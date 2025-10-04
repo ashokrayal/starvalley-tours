@@ -1,0 +1,98 @@
+
+/* Global Styles */
+:root{
+  --primary:#512DA8;
+  --secondary:#FFA000;
+  --accent:#1976D2;
+  --light:#F5F5F5;
+  --dark:#212121;
+}
+*{box-sizing:border-box}
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--light);
+  color: var(--dark);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--primary);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.logo{font-weight:700;font-size:1.1rem}
+.nav-links{list-style:none;display:flex;gap:1rem;margin:0;padding:0}
+.nav-links a{color:#fff;padding:0.35rem 0.5rem;border-radius:4px}
+.nav-links a.active, .nav-links a:hover{background:rgba(255,255,255,0.06);border-bottom:2px solid var(--secondary)}
+
+/* Hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:2rem;background:linear-gradient(90deg,var(--primary),var(--accent));color:#fff}
+.hero-content{flex:1 1 420px;padding:1rem}
+.hero-image{flex:1 1 420px;padding:1rem;text-align:center}
+h1{margin:0 0 0.5rem 0;font-size:2rem;color:#fff}
+.hero p{margin:0 0 1rem 0}
+
+/* Buttons */
+.btn{display:inline-block;padding:0.65rem 1rem;margin:0.25rem;border-radius:6px;font-weight:600}
+.btn.primary{background:var(--secondary);color:#fff}
+.btn.secondary{background:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.2)}
+
+/* Sections */
+.section{padding:2.5rem 1.25rem;margin:1rem auto;max-width:1100px;background:#fff;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.section h2{color:var(--primary);margin-top:0}
+
+/* Features Grid */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.feature{text-align:center;padding:1rem}
+.feature img{width:64px;margin:0 auto 0.75rem}
+
+/* Testimonials */
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.testimonial{background:var(--light);padding:1rem;border-radius:8px;border:1px solid rgba(0,0,0,0.03)}
+.testimonial p{font-style:italic;margin:0 0 0.5rem}
+
+/* Pricing table */
+.pricing-table{width:100%;border-collapse:collapse;margin-top:1rem}
+.pricing-table th, .pricing-table td{border:1px solid #e6e6e6;padding:0.75rem;text-align:center}
+.pricing-table th{background:var(--primary);color:#fff}
+
+/* Tours grid */
+.tour-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.tour-card{background:var(--light);padding:1rem;border-radius:8px;text-align:center}
+.tour-card h3{margin:0.5rem 0}
+
+/* Contact */
+.contact-info p{margin:0.25rem 0}
+
+/* Blog grid */
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.blog-card{background:#fff;padding:1rem;border-radius:8px;border:1px solid #eee}
+
+/* Footer */
+footer{background:var(--dark);color:#fff;padding:2rem 1rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;max-width:1100px;margin:0 auto}
+.footer-grid h4{margin-top:0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.06);padding-top:1rem;margin-top:1rem;text-align:center;color:rgba(255,255,255,0.7)}
+
+/* Floating WhatsApp */
+.whatsapp-float{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;border-radius:50%;width:56px;height:56px;display:flex;align-items:center;justify-content:center;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,0.2)}
+.whatsapp-float img{width:28px;height:28px}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  h1{font-size:1.5rem}
+  .navbar{padding:0.75rem 1rem}
+}
