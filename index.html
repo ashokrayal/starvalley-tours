@@ -1,123 +1,324 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-
-<title>Star Valley Tours - Luxury Cabs & Tours in Jaipur</title>
-<meta name="description" content="Star Valley Tours Jaipur - Premium cab services, Rajasthan tours, and Char Dham Yatra. 24x7 pick & drop with luxury vehicles.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Valley Tours - Premium Cab Services & Tours in Jaipur</title>
+    <meta name="description" content="Star Valley Tours offers premium cab services, Rajasthan tours, and Char Dham Yatra from Jaipur. 24x7 service with luxury vehicles, experienced drivers, and transparent pricing.">
+    <meta name="keywords" content="cab service Jaipur, tour packages Rajasthan, Char Dham Yatra, luxury vehicles, airport pickup Jaipur">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- SEO Meta Tags -->
+    <meta property="og:title" content="Star Valley Tours - Premium Travel Services in Jaipur">
+    <meta property="og:description" content="Luxury cab services, Rajasthan tours, and spiritual pilgrimages with professional drivers and comfortable vehicles.">
+    <meta property="og:image" content="https://starvalleytours.com/images/hero.jpg">
+    <meta property="og:url" content="https://starvalleytours.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Star Valley Tours - Premium Travel Services">
+    <meta name="twitter:description" content="Luxury cab services and tours in Jaipur, Rajasthan">
+    <meta name="twitter:image" content="https://starvalleytours.com/images/hero.jpg">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Star Valley Tours",
+      "description": "Premium cab services and tour packages in Jaipur, Rajasthan",
+      "url": "https://starvalleytours.com",
+      "logo": "https://starvalleytours.com/images/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+919540807347",
+        "contactType": "customer service",
+        "availableLanguage": ["English", "Hindi"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "P.No. 87, Narayan Vihar, Nangal Jaisa Bohara, Niwaru Road, Jhotwara",
+        "addressLocality": "Jaipur",
+        "addressRegion": "Rajasthan",
+        "postalCode": "302012",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://wa.me/919540807347",
+        "https://www.facebook.com/starvalleytours",
+        "https://www.instagram.com/starvalleytours"
+      ]
+    }
+    </script>
 </head>
 <body>
-<header>
-  <nav class="navbar">
-    <div class="logo">Star Valley Tours</div>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="cabs.html">Cabs</a></li>
-      <li><a href="tours.html">Tours</a></li>
-      <li><a href="blogs.html">Blogs</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">Star Valley Tours</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="cabs.html">Cab Services</a></li>
+                <li><a href="tours.html">Tour Packages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section class="hero">
-  <div class="hero-content">
-    <h1>Dream it &amp; see it with premier travel</h1>
-    <p>Luxury vehicles, reliable service, 24x7 availability across India.</p>
-    <div class="cta-buttons">
-      <a href="tel:+919540807347" class="btn primary">Call Now</a>
-      <a href="https://wa.me/919540807347" class="btn secondary" target="_blank">WhatsApp</a>
-      <a href="mailto:starvalleytours@gmail.com" class="btn ghost">Email Us</a>
-    </div>
-  </div>
-  <div class="hero-image">
-    <img src="images/hero.jpg" alt="Star Valley Tours Luxury Travel">
-  </div>
-</section>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <img src="images/hero.jpg" alt="Star Valley Tours - Premium Travel Services in Jaipur with luxury vehicles and professional drivers" class="hero-bg-image">
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Experience Premium Travel with Star Valley Tours</h1>
+                <p>Your trusted partner for luxury cab services, unforgettable Rajasthan tours, and spiritual Char Dham Yatra. Professional drivers, comfortable vehicles, and 24x7 availability across India.</p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Safe & Secure</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>24x7 Availability</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-rupee-sign"></i>
+                        <span>Transparent Pricing</span>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="tel:+919540807347" class="btn btn-primary phone-btn">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/919540807347?text=Hi, I'm interested in your travel services" class="btn btn-secondary whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="contact.html" class="btn btn-outline email-btn">
+                        <i class="fas fa-envelope"></i> Get Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section class="section about">
-  <h2>Welcome to Star Valley Tours</h2>
-  <p>We are a Jaipur-based travel company offering premium cab services, custom tours, and All India Tourist Permit vehicles. Whether you need a quick airport pickup, a full-day sightseeing trip, or a spiritual Char Dham Yatra, we ensure comfort and trust on every journey.</p>
-  <ul>
-    <li>✔ 24x7 Pick &amp; Drop Service</li>
-    <li>✔ All India Tourist Permit</li>
-    <li>✔ Luxury Vehicles: Sedans, SUVs, Tempo Travellers, Buses</li>
-  </ul>
-</section>
+    <!-- About Section -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Welcome to Star Valley Tours</h2>
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Based in Jaipur, we are a premier travel company specializing in premium cab services, custom tour packages, and All India Tourist Permit vehicles. Whether you need a quick airport pickup, a full-day sightseeing adventure, or a spiritual pilgrimage, we ensure comfort, safety, and reliability on every journey.
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl);">
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--success); margin-bottom: var(--spacing-sm);">✓ 24x7 Pick & Drop</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Round-the-clock availability for all your travel needs</p>
+                    </div>
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--success); margin-bottom: var(--spacing-sm);">✓ All India Tourist Permit</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Licensed vehicles for interstate travel</p>
+                    </div>
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--success); margin-bottom: var(--spacing-sm);">✓ Luxury Fleet</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Sedans, SUVs, Tempo Travellers, and Buses</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section class="section features">
-  <h2>Why Choose Us</h2>
-  <div class="feature-grid">
-    <div class="feature">
-      <img src="images/icon-driver.png" alt="Experienced Drivers">
-      <h3>Experienced Drivers</h3>
-      <p>Professional chauffeurs with years of experience for a safe journey.</p>
-    </div>
-    <div class="feature">
-      <img src="images/icon-pricing.png" alt="Transparent Pricing">
-      <h3>Transparent Pricing</h3>
-      <p>No hidden costs. What you see is what you pay.</p>
-    </div>
-    <div class="feature">
-      <img src="images/icon-comfort.png" alt="Comfort & Safety">
-      <h3>Comfort & Safety</h3>
-      <p>Luxury vehicles equipped for maximum comfort and safety.</p>
-    </div>
-    <div class="feature">
-      <img src="images/icon-24x7.png" alt="24x7 Service">
-      <h3>24x7 Service</h3>
-      <p>Day or night, we are always available for your travel needs.</p>
-    </div>
-  </div>
-</section>
+    <!-- Features Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2>Why Choose Star Valley Tours</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Professional Drivers</h3>
+                    <p>Our experienced chauffeurs are trained professionals with years of experience, ensuring your safety and comfort throughout the journey.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden costs or surprise charges. We provide clear, upfront pricing with detailed breakdowns for all our services.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Comfort & Safety</h3>
+                    <p>Our luxury vehicles are equipped with modern amenities and maintained to the highest safety standards for maximum comfort.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24x7 Availability</h3>
+                    <p>Day or night, we are always available for your travel needs. Emergency services and last-minute bookings welcome.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section class="section testimonials">
-  <h2>What Our Customers Say</h2>
-  <div class="testimonial-grid">
-    <div class="testimonial">
-      <p>"Very reliable cab service, booked for Jaipur sightseeing. Driver was polite and professional."</p>
-      <h4>Rajesh, Delhi</h4>
-    </div>
-    <div class="testimonial">
-      <p>"We went on the Char Dham Yatra with Star Valley Tours. Vehicles were clean and comfortable."</p>
-      <h4>Anita, Mumbai</h4>
-    </div>
-    <div class="testimonial">
-      <p>"Excellent service for airport transfers in Jaipur. On time and reasonable rates."</p>
-      <h4>Vikram, Jaipur</h4>
-    </div>
-  </div>
-</section>
+    <!-- Testimonials Section -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"Excellent service! Booked for Jaipur sightseeing and the driver was very knowledgeable about local attractions. The vehicle was clean and comfortable. Highly recommended!"</p>
+                    <h4>Rajesh Kumar, Delhi</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"We went on the Char Dham Yatra with Star Valley Tours. The entire experience was seamless - from booking to completion. Vehicles were well-maintained and drivers were professional."</p>
+                    <h4>Anita Sharma, Mumbai</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Reliable and punctual service for airport transfers. The pricing is fair and transparent. I've been using their services for over a year now."</p>
+                    <h4>Vikram Singh, Jaipur</h4>
+                </div>
+                <div class="testimonial">
+                    <p>"Outstanding service for our family trip to Rajasthan. The driver became like family and showed us places we never knew existed. Will definitely book again!"</p>
+                    <h4>Priya Mehta, Bangalore</h4>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Services Overview -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-xl); margin-top: var(--spacing-2xl);">
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); text-align: center;">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-md);">Cab Services</h3>
+                    <p style="margin-bottom: var(--spacing-lg);">Airport transfers, city rides, and outstation trips with our premium fleet of vehicles.</p>
+                    <a href="cabs.html" class="btn btn-primary">
+                        <i class="fas fa-car"></i> View Fleet & Pricing
+                    </a>
+                </div>
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); text-align: center;">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-md);">Tour Packages</h3>
+                    <p style="margin-bottom: var(--spacing-lg);">Discover Rajasthan's beauty and embark on spiritual journeys with our curated tour packages.</p>
+                    <a href="tours.html" class="btn btn-primary">
+                        <i class="fas fa-route"></i> Explore Tours
+                    </a>
+                </div>
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); text-align: center;">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-md);">Custom Tours</h3>
+                    <p style="margin-bottom: var(--spacing-lg);">Tailored itineraries designed specifically for your interests, schedule, and budget.</p>
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-map-marked-alt"></i> Plan Your Trip
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<footer>
-  <div class="footer-grid">
-    <div>
-      <h4>Quick Links</h4>
-      <ul style="list-style:none;padding:0;margin:0">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="cabs.html">Cabs</a></li>
-        <li><a href="tours.html">Tours</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact Us</h4>
-      <p>📞 <a href="tel:+919540807347" style="color:inherit">+91 95408 07347</a></p>
-      <p>✉ <a href="mailto:starvalleytours@gmail.com" style="color:inherit">starvalleytours@gmail.com</a></p>
-      <p>🏠 P.No. 87, Narayan Vihar, Niwaru Road, Jaipur - 302012</p>
-      <p>GSTIN: 08HIEPK2318N1ZX</p>
-    </div>
-    <div>
-      <h4>Follow Us</h4>
-      <p><a href="https://wa.me/919540807347" target="_blank" style="color:var(--secondary)">WhatsApp</a> | <a href="#" style="color:var(--secondary)">Facebook</a> | <a href="#" style="color:var(--secondary)">Instagram</a></p>
-    </div>
-  </div>
-  <p class="footer-bottom">© 2025 Star Valley Tours | All Rights Reserved</p>
-</footer>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cabs.html">Cab Services</a></li>
+                    <li><a href="tours.html">Tour Packages</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Information</h4>
+                <p>📞 <a href="tel:+919540807347">+91 95408 07347</a></p>
+                <p>✉️ <a href="mailto:starvalleytours@gmail.com">starvalleytours@gmail.com</a></p>
+                <p>📍 P.No. 87, Narayan Vihar, Nangal Jaisa Bohara, Niwaru Road, Jhotwara, Jaipur - 302012</p>
+                <p>🏢 GSTIN: 08HIEPK2318N1ZX</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <p>
+                    <a href="https://wa.me/919540807347" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a> | 
+                    <a href="https://www.facebook.com/starvalleytours" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a> | 
+                    <a href="https://www.instagram.com/starvalleytours" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </p>
+                <p style="margin-top: var(--spacing-md); font-size: 0.9rem;">
+                    Available 24x7 for your travel needs
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Star Valley Tours. All rights reserved. | Licensed Travel Agency | Jaipur, Rajasthan</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919540807347?text=Hi, I'm interested in your travel services" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuToggle').addEventListener('click', function() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add loading animation to buttons
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (this.href && !this.href.includes('tel:') && !this.href.includes('mailto:')) {
+                    this.innerHTML = '<span class="loading"></span> Loading...';
+                }
+            });
+        });
+    </script>
 </body>
 </html>

@@ -1,90 +1,350 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages - Star Valley Tours | Char Dham Yatra & Rajasthan Tours</title>
+    <meta name="description" content="Explore our premium tour packages including Char Dham Yatra, Rajasthan tours, and Jaipur sightseeing. Custom itineraries with luxury vehicles and experienced guides.">
+    <meta name="keywords" content="Char Dham Yatra, Rajasthan tours, Jaipur sightseeing, tour packages, pilgrimage tours, Golden Triangle">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
 <link rel="stylesheet" href="css/style.css">
 
-<title>Tours - Star Valley Tours</title>
-<meta name="description" content="Tour packages by Star Valley Tours. Char Dham Yatra, Jaipur Sightseeing, Golden Triangle and custom packages.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
 </head>
 <body>
-<header>
+    <!-- Header -->
+    <header class="header">
   <nav class="navbar">
-    <div class="logo">Star Valley Tours</div>
-    <ul class="nav-links">
+            <a href="index.html" class="logo">Star Valley Tours</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
-      <li><a href="cabs.html">Cabs</a></li>
-      <li><a href="tours.html" class="active">Tours</a></li>
-      <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="cabs.html">Cab Services</a></li>
+                <li><a href="tours.html" class="active">Tour Packages</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<section class="section">
-  <h2>Explore Our Tour Packages</h2>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Amazing Tour Packages</h1>
+            <p>From spiritual Char Dham Yatra to exploring the royal heritage of Rajasthan, we offer carefully curated tour packages with luxury vehicles, experienced guides, and unforgettable experiences.</p>
+            <div class="cta-buttons">
+                <a href="tel:+919540807347" class="btn btn-primary phone-btn">
+                    <i class="fas fa-phone"></i> Call for Booking
+                </a>
+                <a href="https://wa.me/919540807347?text=Hi, I'm interested in your tour packages" class="btn btn-secondary whatsapp-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="contact.html" class="btn btn-outline email-btn">
+                    <i class="fas fa-envelope"></i> Custom Quote
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spiritual Tours Section -->
+    <section class="section section-light">
+        <div class="container">
+            <h2>Spiritual Pilgrimage Tours</h2>
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: var(--spacing-2xl); max-width: 800px; margin-left: auto; margin-right: auto;">
+                Embark on a spiritual journey with our Char Dham Yatra packages. Experience divine blessings while traveling in comfort and safety with our experienced drivers and well-maintained vehicles.
+            </p>
   <div class="tour-grid">
     <div class="tour-card">
-      <img src="images/yamunotri.jpg" alt="Yamunotri">
+                    <img src="images/yamunotri.jpg" alt="Yamunotri Temple - Sacred pilgrimage destination in Uttarakhand for Char Dham Yatra">
+                    <div class="tour-card-content">
       <h3>Yamunotri Yatra</h3>
-      <p>Spiritual journey to the source of River Yamuna with comfortable travel and experienced guides.</p>
-      <a class="btn primary" href="https://wa.me/919540807347?text=Hi%20I%20want%20details%20for%20Yamunotri%20Yatra" target="_blank">Enquire Now</a>
+                        <p>Visit the sacred source of River Yamuna. Our package includes comfortable accommodation, experienced drivers, and all necessary arrangements for a peaceful pilgrimage.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 3-4 days</li>
+                            <li>Best Time: May - October</li>
+                            <li>Difficulty: Moderate</li>
+                            <li>Includes: Transport, Accommodation, Guide</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want details for Yamunotri Yatra package" target="_blank">
+                            <i class="fas fa-info-circle"></i> Enquire Now
+                        </a>
+                    </div>
     </div>
+                
     <div class="tour-card">
-      <img src="images/gangotri.jpg" alt="Gangotri">
+                    <img src="images/gangotri.webp" alt="Gangotri Temple - Sacred source of River Ganga in Himalayas for Char Dham Yatra">
+                    <div class="tour-card-content">
       <h3>Gangotri Yatra</h3>
-      <p>Pilgrimage to the sacred origin of River Ganga in Uttarakhand.</p>
-      <a class="btn primary" href="https://wa.me/919540807347?text=Hi%20I%20want%20details%20for%20Gangotri%20Yatra" target="_blank">Enquire Now</a>
+                        <p>Experience the divine at the origin of River Ganga. Our package ensures a comfortable journey with proper accommodation and experienced drivers familiar with mountain routes.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 3-4 days</li>
+                            <li>Best Time: May - October</li>
+                            <li>Difficulty: Moderate</li>
+                            <li>Includes: Transport, Accommodation, Guide</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want details for Gangotri Yatra package" target="_blank">
+                            <i class="fas fa-info-circle"></i> Enquire Now
+                        </a>
+                    </div>
     </div>
+                
     <div class="tour-card">
-      <img src="images/kedarnath.jpg" alt="Kedarnath">
+                    <img src="images/kedarnath.jpg" alt="Kedarnath Temple - Sacred Jyotirlinga shrine in Uttarakhand for spiritual pilgrimage">
+                    <div class="tour-card-content">
       <h3>Kedarnath Yatra</h3>
-      <p>Visit the holy Kedarnath Temple with reliable transport and safety measures.</p>
-      <a class="btn primary" href="https://wa.me/919540807347?text=Hi%20I%20want%20details%20for%20Kedarnath%20Yatra" target="_blank">Enquire Now</a>
+                        <p>Seek blessings at the sacred Kedarnath Temple. Our experienced team handles all logistics, ensuring your spiritual journey is safe and comfortable.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 4-5 days</li>
+                            <li>Best Time: May - October</li>
+                            <li>Difficulty: Challenging</li>
+                            <li>Includes: Transport, Accommodation, Guide</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want details for Kedarnath Yatra package" target="_blank">
+                            <i class="fas fa-info-circle"></i> Enquire Now
+                        </a>
+                    </div>
     </div>
+                
     <div class="tour-card">
-      <img src="images/badrinath.jpg" alt="Badrinath">
+                    <img src="images/badrinath.webp" alt="Badrinath Temple - Sacred Vishnu temple in Uttarakhand for Char Dham Yatra">
+                    <div class="tour-card-content">
       <h3>Badrinath Yatra</h3>
-      <p>Complete Char Dham experience ending at Badrinath with comfortable stays and transit.</p>
-      <a class="btn primary" href="https://wa.me/919540807347?text=Hi%20I%20want%20details%20for%20Badrinath%20Yatra" target="_blank">Enquire Now</a>
+                        <p>Complete your Char Dham journey at Badrinath. Our comprehensive package includes comfortable stays, reliable transport, and all necessary arrangements.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 3-4 days</li>
+                            <li>Best Time: May - October</li>
+                            <li>Difficulty: Moderate</li>
+                            <li>Includes: Transport, Accommodation, Guide</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want details for Badrinath Yatra package" target="_blank">
+                            <i class="fas fa-info-circle"></i> Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
     </div>
+    </section>
+
+    <!-- Rajasthan Tours Section -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2>Rajasthan Heritage Tours</h2>
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: var(--spacing-2xl); max-width: 800px; margin-left: auto; margin-right: auto;">
+                Discover the royal heritage and vibrant culture of Rajasthan. From majestic palaces to colorful festivals, experience the true essence of this magnificent state.
+            </p>
+            <div class="tour-grid">
     <div class="tour-card">
-      <img src="images/jaipur.jpg" alt="Jaipur Sightseeing">
-      <h3>Jaipur Sightseeing</h3>
-      <p>Discover Amber Fort, City Palace, Hawa Mahal, and the vibrant markets of Jaipur.</p>
-      <a class="btn primary" href="https://wa.me/919540807347?text=Hi%20I%20want%20Jaipur%20Sightseeing%20details" target="_blank">Enquire Now</a>
+                    <img src="images/jaipur.jpg" alt="Jaipur Pink City - Royal heritage and cultural attractions in Rajasthan">
+                    <div class="tour-card-content">
+                        <h3>Jaipur Pink City Tour</h3>
+                        <p>Explore the Pink City with visits to Amber Fort, City Palace, Hawa Mahal, and Jantar Mantar. Experience the royal grandeur and rich history of Jaipur.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 1-2 days</li>
+                            <li>Highlights: Amber Fort, City Palace, Hawa Mahal</li>
+                            <li>Includes: Transport, Guide, Entry Fees</li>
+                            <li>Best for: First-time visitors</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want Jaipur sightseeing tour details" target="_blank">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="tour-card">
+                    <img src="images/golden-triangle-tour.png" alt="Golden Triangle Tour - Delhi Agra Jaipur heritage circuit">
+                    <div class="tour-card-content">
+                        <h3>Golden Triangle Tour</h3>
+                        <p>Experience the best of Delhi, Agra, and Jaipur. Visit iconic monuments including Taj Mahal, Red Fort, and Amber Palace in this classic Indian tour.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 6-7 days</li>
+                            <li>Route: Delhi → Agra → Jaipur → Delhi</li>
+                            <li>Includes: Transport, Accommodation, Guide</li>
+                            <li>Best for: International tourists</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want Golden Triangle tour package details" target="_blank">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="tour-card">
+                    <img src="images/rajasthan.webp" alt="Rajasthan Cultural Tour - Heritage and cultural experiences in royal state">
+                    <div class="tour-card-content">
+                        <h3>Rajasthan Cultural Tour</h3>
+                        <p>Immerse yourself in Rajasthan's rich culture with visits to Jodhpur, Udaipur, and Jaisalmer. Experience local traditions, folk dances, and desert safaris.</p>
+                        <ul style="text-align: left; margin: var(--spacing-lg) 0;">
+                            <li>Duration: 8-10 days</li>
+                            <li>Highlights: Blue City, Lake City, Golden City</li>
+                            <li>Includes: Transport, Accommodation, Cultural Shows</li>
+                            <li>Best for: Culture enthusiasts</li>
+                        </ul>
+                        <a class="btn btn-primary" href="https://wa.me/919540807347?text=Hi, I want Rajasthan cultural tour details" target="_blank">
+                            <i class="fas fa-calendar-check"></i> Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Tours Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h2>Custom Tour Packages</h2>
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Can't find what you're looking for? We specialize in creating custom tour packages tailored to your specific interests, schedule, and budget. Let us design your perfect journey.
+                </p>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-lg); margin: var(--spacing-2xl) 0;">
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--primary); margin-bottom: var(--spacing-sm);">🏛️ Heritage Tours</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Customized heritage tours focusing on historical monuments and cultural sites</p>
+                    </div>
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--primary); margin-bottom: var(--spacing-sm);">🌄 Adventure Tours</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Thrilling adventure tours including trekking, camping, and outdoor activities</p>
+                    </div>
+                    <div style="padding: var(--spacing-lg); background: var(--gray-100); border-radius: var(--radius-md);">
+                        <h4 style="color: var(--primary); margin-bottom: var(--spacing-sm);">🏞️ Nature Tours</h4>
+                        <p style="margin: 0; font-size: 0.9rem;">Scenic nature tours to national parks, wildlife sanctuaries, and hill stations</p>
+                    </div>
+                </div>
+                <a href="contact.html" class="btn btn-primary">
+                    <i class="fas fa-map-marked-alt"></i> Plan Your Custom Tour
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Inclusions -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2>What's Included in Our Tours</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-xl); margin-top: var(--spacing-2xl);">
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-lg);">Transportation</h3>
+                    <ul style="text-align: left;">
+                        <li>Luxury vehicles (Sedan, SUV, Tempo Traveller)</li>
+                        <li>Experienced and licensed drivers</li>
+                        <li>Fuel and toll charges</li>
+                        <li>Driver accommodation and meals</li>
+                    </ul>
+                </div>
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-lg);">Accommodation</h3>
+                    <ul style="text-align: left;">
+                        <li>Comfortable hotel stays</li>
+                        <li>Breakfast included</li>
+                        <li>Clean and hygienic rooms</li>
+                        <li>24x7 room service</li>
+                    </ul>
+                </div>
+                <div style="background: var(--white); padding: var(--spacing-xl); border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                    <h3 style="color: var(--primary); margin-bottom: var(--spacing-lg);">Services</h3>
+                    <ul style="text-align: left;">
+                        <li>Professional tour guides</li>
+                        <li>Entry fees to monuments</li>
+                        <li>All applicable taxes</li>
+                        <li>24x7 customer support</li>
+                    </ul>
+                </div>
     </div>
   </div>
 </section>
 
+    <!-- Booking Information -->
+    <section class="section section-light">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                <h2>Ready to Book Your Dream Tour?</h2>
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Contact us today to discuss your travel requirements. We'll create a customized itinerary that perfectly matches your interests and budget.
+                </p>
+                <div class="cta-buttons">
+                    <a href="tel:+919540807347" class="btn btn-primary phone-btn">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="https://wa.me/919540807347?text=Hi, I'm interested in booking a tour package" class="btn btn-secondary whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="contact.html" class="btn btn-outline email-btn">
+                        <i class="fas fa-envelope"></i> Get Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<footer>
+    <!-- Footer -->
+    <footer class="footer">
   <div class="footer-grid">
     <div>
       <h4>Quick Links</h4>
-      <ul style="list-style:none;padding:0;margin:0">
+                <ul>
         <li><a href="index.html">Home</a></li>
-        <li><a href="cabs.html">Cabs</a></li>
-        <li><a href="tours.html">Tours</a></li>
-        <li><a href="blogs.html">Blogs</a></li>
-        <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cabs.html">Cab Services</a></li>
+                    <li><a href="tours.html">Tour Packages</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
       </ul>
     </div>
     <div>
-      <h4>Contact Us</h4>
-      <p>📞 <a href="tel:+919540807347" style="color:inherit">+91 95408 07347</a></p>
-      <p>✉ <a href="mailto:starvalleytours@gmail.com" style="color:inherit">starvalleytours@gmail.com</a></p>
-      <p>🏠 P.No. 87, Narayan Vihar, Niwaru Road, Jaipur - 302012</p>
-      <p>GSTIN: 08HIEPK2318N1ZX</p>
+                <h4>Contact Information</h4>
+                <p>📞 <a href="tel:+919540807347">+91 95408 07347</a></p>
+                <p>✉️ <a href="mailto:starvalleytours@gmail.com">starvalleytours@gmail.com</a></p>
+                <p>📍 P.No. 87, Narayan Vihar, Nangal Jaisa Bohara, Niwaru Road, Jhotwara, Jaipur - 302012</p>
+                <p>🏢 GSTIN: 08HIEPK2318N1ZX</p>
     </div>
     <div>
       <h4>Follow Us</h4>
-      <p><a href="https://wa.me/919540807347" target="_blank" style="color:var(--secondary)">WhatsApp</a> | <a href="#" style="color:var(--secondary)">Facebook</a> | <a href="#" style="color:var(--secondary)">Instagram</a></p>
+                <p>
+                    <a href="https://wa.me/919540807347" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a> | 
+                    <a href="https://www.facebook.com/starvalleytours" target="_blank">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </a> | 
+                    <a href="https://www.instagram.com/starvalleytours" target="_blank">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                </p>
+                <p style="margin-top: var(--spacing-md); font-size: 0.9rem;">
+                    Available 24x7 for your travel needs
+                </p>
     </div>
   </div>
-  <p class="footer-bottom">© 2025 Star Valley Tours | All Rights Reserved</p>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Star Valley Tours. All rights reserved. | Licensed Travel Agency | Jaipur, Rajasthan</p>
+        </div>
 </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919540807347?text=Hi, I'm interested in your tour packages" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuToggle').addEventListener('click', function() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+    </script>
 </body>
 </html>
