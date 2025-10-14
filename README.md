@@ -26,7 +26,7 @@ starvalley-tours/
 ├── tours.html              # Tour packages
 ├── contact.html            # Contact information and form
 ├── css/
-│   └── style.css           # Main stylesheet
+│   └── main.css           # Main stylesheet
 ├── images/                 # All images and assets
 │   ├── hero.jpg
 │   ├── jaipur.jpg
@@ -150,7 +150,7 @@ Search and replace the following across all HTML files:
 ## 🔧 Customization Guide
 
 ### Changing Colors
-Update CSS custom properties in `css/style.css`:
+Update CSS custom properties in `css/main.css`:
 ```css
 :root {
   --primary: #2C3E50;
