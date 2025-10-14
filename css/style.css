@@ -200,7 +200,7 @@ img {
   right: 0;
   bottom: 0;
   background: linear-gradient(135deg, rgba(44, 62, 80, 0.9) 0%, rgba(52, 152, 219, 0.8) 100%);
-  z-index: 2;
+  /* z-index: 2; */
 }
 
 .hero-content {
@@ -838,6 +838,22 @@ img {
   overflow: hidden;
 }
 
+.footer p,
+.footer-bottom p {
+  color: var(--gray-300);   /* same as your footer links */
+  font-weight: 500;         /* match link weight if needed */
+}
+
+.footer p a {
+  color: var(--gray-300);   /* links inside p also match */
+  text-decoration: none;
+}
+
+.footer p a:hover {
+  color: var(--white);      /* optional: hover effect like other links */
+}
+
+
 .footer::before {
   content: '';
   position: absolute;
@@ -847,6 +863,7 @@ img {
   bottom: 0;
   background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="footerPattern" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="white" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23footerPattern)"/></svg>');
   opacity: 0.3;
+  pointer-events: none;
 }
 
 .footer-column {
